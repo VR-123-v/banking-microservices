@@ -3,3 +3,15 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .envtrivy-result.json
+@'
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+trivy-report.json
+trivy-result.json
+'@ | Set-Content .gitignore -Encoding utf8
