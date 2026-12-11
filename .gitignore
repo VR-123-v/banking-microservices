@@ -1,17 +1,33 @@
+﻿# Python
 .venv/
 __pycache__/
 .pytest_cache/
 *.pyc
-.envtrivy-result.json
-@'
-.venv/
-__pycache__/
-.pytest_cache/
-*.pyc
+.env
+
+# Terraform
 .terraform/
 *.tfstate
-*.tfstate.backup
+*.tfstate.*
 *.tfvars
+*.tfplan
+tfplan
+cleanup.tfplan
+cloudwatch.tfplan
+state-backup-*.json
+
+# Security scan reports
 trivy-report.json
 trivy-result.json
-'@ | Set-Content .gitignore -Encoding utf8
+
+# Secrets
+*.pem
+*.key
+credentials
+.aws/
+
+# Test reports
+coverage/
+htmlcov/
+/docker.exe
+/jenkins_home/

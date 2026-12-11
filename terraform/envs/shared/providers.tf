@@ -22,9 +22,10 @@ provider "aws" {
 
   default_tags {
     tags = {
-      Project   = "banking-microservices"
-      ManagedBy = "terraform"
-      Stack     = "shared"
+      Project     = var.project_name
+      Environment = var.environment
+      ManagedBy   = "terraform"
+      Stack       = "shared"
     }
   }
 }
